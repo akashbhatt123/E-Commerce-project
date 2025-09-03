@@ -1,0 +1,21 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# Maven/Gradle (if used)
+target/
+out/
+.gradle/
+build/
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS/other
+.DS_Store
+Thumbs.db
